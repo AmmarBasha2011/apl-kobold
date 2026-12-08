@@ -1,0 +1,20 @@
+{
+  "name": "kobold",
+  "package": "kobold",
+  "version": "1.0.0",
+  "title": "مكتبة kobold — مكتبة kobold للغة APL للغة APL",
+  "description": "مكتبة kobold للغة APL. كلمات عربية للغة APL تلف حزمة kobold.",
+  "entry": "kobold_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kobold"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kobold"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kobold"
+}
