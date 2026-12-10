@@ -3,7 +3,7 @@
  "package": "kobold",
  "version": "1.0.0",
  "title": "مكتبة kobold للغة APL",
- "description": "مكتبة kobold للغة APL. كلمات عربية للغة APL تلف حزمة kobold.",
+ "description": "أدوات كتابة الاختبارات في بايثون بأسماء عربية: تأكيدات الاستجابات ومطابقتها.",
  "entry": "kobold_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
